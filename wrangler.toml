@@ -1,3 +1,5 @@
+pages_build_output_dir = "dist"
+compatibility_flags = ["nodejs_compat"]
 [[kv_namespaces]]
 binding = "bgkv"
 id = "cbd11575c3504e6bb043c1c250d2f7ed"
