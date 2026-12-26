@@ -1,4 +1,4 @@
-   #    全面升级为botgroup.chat桌面客户端
+    #    全面升级为botgroup.chat桌面客户端
 
 移步 [https://github.com/maojindao55/botgroup.chat-desktop](https://github.com/maojindao55/botgroup.chat-desktop)
 
